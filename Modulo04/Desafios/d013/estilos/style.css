@@ -13,7 +13,7 @@ html, body{
 main{
     height: 100vh;
     position: relative;
-    background-image: url(images/fundo-madeira.jpg);
+    background-image: url(../images/fundo-madeira.jpg);
     background-position: center center;
     background-repeat: no-repeat;
     background-attachment: fixed;
@@ -27,7 +27,7 @@ section{
     transform: translate(-50%, -50%);
     height: 627px;
     width: 311px;
-    background-image: url(images/frame-iphone.png);
+    background-image: url(../images/frame-iphone.png);
 }
 
 iframe#tela{
