@@ -1,0 +1,68 @@
+/* Typical Device Breakpoints
+Pequenas telas: até 600px
+Celular: 600px até 768px
+Tablet: 768px até 1024px
+Desktop: 1200px até 1440px
+Grandes telas: 1400px até 1920px
+*/
+
+@charset "UTF-8";
+
+/* Versão para todas as outras mídias */
+
+@media print{
+
+    *{
+        font-family: 'Courier New', Courier, monospace;
+    }
+
+    body{
+        background-image: url(../images/back-print.jpg); /*Desnecessário*/
+    }
+    
+    main{
+        border: 2px solid black;
+    }
+
+    main h1{
+        text-shadow: none;
+        color: black;    
+    }
+
+    main::after{
+        content: 'Essa impressão foi feita pelo joao pedro';
+        text-decoration: underline;
+        width: 90vw;
+    }
+
+    img#phone{display: none;}
+    img#print{display: block;}
+}
+
+@media screen and (min-width: 768px) and (max-width: 1030px) {
+    body{
+        background-image: url(../images/back-tablet.jpg);
+    }
+    img#phone{display: none;}
+    img#tablet{display: block;}
+    
+}
+@media screen and (min-width: 1030px) and (max-width: 1440px) {
+    body{
+        background-image: url(../images/back-pc.jpg);
+    }
+    img#phone{display: none;}
+    img#pc{display: block;}
+    
+}
+@media screen and (min-width: 1440px) and (max-width: 1920px) {
+    body{
+        background-image: url(../images/back-tv.jpg);
+    }
+    main{
+        width: 700px;
+    }
+    img#phone{display: none;}
+    img#tv{display: block;}
+    
+}

@@ -1,0 +1,45 @@
+@charset "UTF-8";
+
+/* Versão para todas as outras mídias */
+
+@media print{
+
+    *{
+        font-family: 'Courier New', Courier, monospace;
+    }
+
+    main::after{
+        content: 'Essa impressão foi feita pelo joao pedro';
+        text-decoration: underline;
+        width: 90vw;
+    }
+
+}
+
+@media screen and (min-width: 768px){
+
+    i#burguer{
+        display: none;
+    }
+
+    header > menu {
+        display: block !important;
+        padding: 10px 10px 9px 0px;
+    }
+    
+    header> menu > ul > li{
+        display: inline;
+    }
+    
+    header> menu > ul > li > a{
+        text-align: left;
+        display: inline;
+        padding: 10px;
+        border-top: none;
+    }
+
+    main{
+        max-width: 768px;
+        min-width: 400px;
+    }
+}
